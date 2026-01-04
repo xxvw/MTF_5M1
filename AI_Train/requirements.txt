@@ -1,0 +1,20 @@
+# MT5 Python API
+MetaTrader5>=5.0.45
+
+# Data processing
+numpy>=2.0.0
+pandas>=2.0.0
+
+# Machine Learning (PyTorch - Python 3.13対応)
+torch>=2.0.0
+scikit-learn>=1.0.0
+
+# ONNX export
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# Visualization (optional)
+matplotlib>=3.5.0
+
+# Technical indicators
+ta>=0.10.0
